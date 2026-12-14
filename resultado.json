@@ -1,0 +1,146 @@
+{
+  "selected": [
+    {
+      "id": "02",
+      "title": "Eliminar duplicados",
+      "description": "Duplicidade distorce indicadores",
+      "points": 5,
+      "requester": "BI",
+      "type": "Bug",
+      "priority": 1,
+      "impact": "Alto",
+      "urgency": "Alta",
+      "deps": [],
+      "reason": "Critério 1; impacto Alto; urgência Alta; cabe na capacidade e dependências satisfeitas."
+    },
+    {
+      "id": "01",
+      "title": "Corrigir pipeline ETL",
+      "description": "Falha impede atualização diária",
+      "points": 8,
+      "requester": "Engenharia",
+      "type": "Bug",
+      "priority": 1,
+      "impact": "Alto",
+      "urgency": "Alta",
+      "deps": [],
+      "reason": "Critério 1; impacto Alto; urgência Alta; cabe na capacidade e dependências satisfeitas."
+    },
+    {
+      "id": "10",
+      "title": "Alertas de falhas",
+      "description": "Notificar falhas após correção ETL",
+      "points": 3,
+      "requester": "Engenharia",
+      "type": "Melhoria",
+      "priority": 2,
+      "impact": "Alto",
+      "urgency": "Alta",
+      "deps": [
+        "01"
+      ],
+      "reason": "Critério 2; impacto Alto; urgência Alta; cabe na capacidade e dependências satisfeitas."
+    },
+    {
+      "id": "03",
+      "title": "Validar qualidade",
+      "description": "Validar unicidade após deduplicação",
+      "points": 5,
+      "requester": "Governança",
+      "type": "Melhoria",
+      "priority": 2,
+      "impact": "Alto",
+      "urgency": "Alta",
+      "deps": [
+        "02"
+      ],
+      "reason": "Critério 2; impacto Alto; urgência Alta; cabe na capacidade e dependências satisfeitas."
+    },
+    {
+      "id": "06",
+      "title": "Otimizar SQL",
+      "description": "Reduzir latência de consultas",
+      "points": 3,
+      "requester": "Engenharia",
+      "type": "Melhoria",
+      "priority": 3,
+      "impact": "Médio",
+      "urgency": "Média",
+      "deps": [],
+      "reason": "Critério 3; impacto Médio; urgência Média; cabe na capacidade e dependências satisfeitas."
+    },
+    {
+      "id": "04",
+      "title": "Automatizar Power BI",
+      "description": "Atualizar relatórios após ETL",
+      "points": 5,
+      "requester": "BI",
+      "type": "Melhoria",
+      "priority": 3,
+      "impact": "Médio",
+      "urgency": "Média",
+      "deps": [
+        "01"
+      ],
+      "reason": "Critério 3; impacto Médio; urgência Média; cabe na capacidade e dependências satisfeitas."
+    }
+  ],
+  "outside": [
+    {
+      "id": "07",
+      "title": "Migrar Data Warehouse",
+      "description": "Migração planejada para nuvem",
+      "points": 28,
+      "requester": "Engenharia",
+      "type": "Dívida técnica",
+      "priority": 3,
+      "impact": "Alto",
+      "urgency": "Média",
+      "deps": [],
+      "reason": "Capacidade restante insuficiente."
+    },
+    {
+      "id": "05",
+      "title": "Criar KPIs",
+      "description": "Adicionar indicadores empresariais",
+      "points": 3,
+      "requester": "Produto",
+      "type": "Funcionalidade",
+      "priority": 4,
+      "impact": "Médio",
+      "urgency": "Média",
+      "deps": [],
+      "reason": "Capacidade restante insuficiente."
+    },
+    {
+      "id": "09",
+      "title": "Documentar pipelines",
+      "description": "Atualizar documentação",
+      "points": 2,
+      "requester": "Engenharia",
+      "type": "Dívida técnica",
+      "priority": 5,
+      "impact": "Baixo",
+      "urgency": "Baixa",
+      "deps": [],
+      "reason": "Capacidade restante insuficiente."
+    }
+  ],
+  "refine": [
+    {
+      "id": "08",
+      "title": "Modelo preditivo",
+      "description": "Prever demanda",
+      "points": "",
+      "requester": "Produto",
+      "type": "Funcionalidade",
+      "priority": "4",
+      "impact": "Médio",
+      "urgency": "Baixa",
+      "deps": [],
+      "reason": "Confirmar estimativa positiva inteira, descrição, classificação e IDs das dependências."
+    }
+  ],
+  "used": 29,
+  "remaining": 1
+}

@@ -1,0 +1,15 @@
+$ python -m unittest discover -s tests -v
+test_empty (test_ai.TestAI.test_empty) ... ok
+test_request (test_ai.TestAI.test_request) ... ok
+test_capacity (test_engine.Tests.test_capacity) ... ok
+test_cycle (test_engine.Tests.test_cycle) ... ok
+test_dependencies (test_engine.Tests.test_dependencies) ... ok
+test_large (test_engine.Tests.test_large) ... ok
+test_missing (test_engine.Tests.test_missing) ... ok
+test_partition (test_engine.Tests.test_partition) ... ok
+test_zero (test_engine.Tests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+OK

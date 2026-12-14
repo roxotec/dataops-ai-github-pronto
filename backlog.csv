@@ -1,0 +1,11 @@
+id,title,description,points,requester,type,priority,impact,urgency,deps
+01,Corrigir pipeline ETL,Falha impede atualização diária,8,Engenharia,Bug,1,Alto,Alta,
+02,Eliminar duplicados,Duplicidade distorce indicadores,5,BI,Bug,1,Alto,Alta,
+03,Validar qualidade,Validar unicidade após deduplicação,5,Governança,Melhoria,2,Alto,Alta,02
+04,Automatizar Power BI,Atualizar relatórios após ETL,5,BI,Melhoria,3,Médio,Média,01
+05,Criar KPIs,Adicionar indicadores empresariais,3,Produto,Funcionalidade,4,Médio,Média,
+06,Otimizar SQL,Reduzir latência de consultas,3,Engenharia,Melhoria,3,Médio,Média,
+07,Migrar Data Warehouse,Migração planejada para nuvem,28,Engenharia,Dívida técnica,3,Alto,Média,
+08,Modelo preditivo,Prever demanda,,Produto,Funcionalidade,4,Médio,Baixa,
+09,Documentar pipelines,Atualizar documentação,2,Engenharia,Dívida técnica,5,Baixo,Baixa,
+10,Alertas de falhas,Notificar falhas após correção ETL,3,Engenharia,Melhoria,2,Alto,Alta,01
